@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: stg_products
+    description: "Staging dei prodotti"
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - unique

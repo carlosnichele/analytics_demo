@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: stg_sales
+    description: "Staging delle vendite"
+    columns:
+      - name: sale_id
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        tests:
+          - not_null
+      - name: product_id
+        tests:
+          - not_null

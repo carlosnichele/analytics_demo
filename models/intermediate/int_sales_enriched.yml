@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: int_sales_enriched
+    description: "Vendite arricchite con info cliente e prodotto"
+    columns:
+      - name: sale_id
+        tests:
+          - not_null
+          - unique

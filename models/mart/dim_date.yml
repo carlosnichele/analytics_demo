@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: dim_date
+    description: "Dimensione date completa caricata in Snowflake"
+    columns:
+      - name: date_day
+        tests:
+          - not_null
+          - unique
